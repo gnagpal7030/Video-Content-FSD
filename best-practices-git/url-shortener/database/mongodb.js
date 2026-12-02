@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 
-const mongoURL = "mongodb://localhost:27017/url-shortener"; // TODO: fix it
+const mongoURL = process.env.MONGO_URL;
 
 if (!mongoURL) {
     console.error("mongoDB URI not defined in .env file");
